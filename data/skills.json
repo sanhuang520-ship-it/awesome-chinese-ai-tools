@@ -1156,6 +1156,15 @@
       "skillCheckedAt": "2026-12-21"
     },
     {
+      "name": "maliang-deai",
+      "cat": "cn",
+      "official": false,
+      "desc": "5 场景（小说/文章/学术/营销/技术；中英日韩）免 Key 本地 AI 写作套路扫描、Fact-Lock v2 事实锚点核验、工作区批量/SARIF 扫描与可选马良中文去 AI 味 API v1",
+      "descEn": "Zero-key local AI writing-pattern scanner across 5 domains (fiction, articles, academic papers, marketing copy, technical docs; ZH/EN/JA/KO), Fact-Lock v2 anchor auditor (numbers, citations, LaTeX math, code blocks, CLI flags, prices, URLs, quotes), workspace batch/SARIF scanner, and optional Maliang Chinese De-AI API v1.",
+      "url": "https://github.com/Deng-m1/maliang-deai",
+      "repo": "Deng-m1/maliang-deai"
+    },
+    {
       "name": "niubiskill",
       "cat": "cn",
       "official": false,
