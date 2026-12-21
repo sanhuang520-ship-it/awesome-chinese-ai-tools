@@ -2924,6 +2924,14 @@
       "skillStatus": "ok",
       "lastPush": "2026-12-18",
       "skillCheckedAt": "2026-12-21"
+    },
+    {
+      "name": "seedream-image",
+      "cat": "design",
+      "official": false,
+      "desc": "通过 Ace Data Cloud 调用 Seedream 5.5 或 5.0，支持文生图、参考图编辑、组图、透明背景编辑和图层拆分。需配置 API 凭证，生成与图层处理按用量计费。",
+      "descEn": "Generate, edit, stream, or decompose images with Seedream 5.5 or 5.0 via AceDataCloud. Use for text-to-image, reference-image editing, related image sets, transparent-background edits, or editable layer extraction.",
+      "url": "https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image"
     }
   ],
   "resources": [
