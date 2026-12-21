@@ -1,6 +1,6 @@
 # 🧩 AI Agent Skills 中文合集
 
-> **212 个 Skill 条目｜85 个中文条目｜✍️ 13 个本站原创**<br>
+> **213 个 Skill 条目｜86 个中文条目｜✍️ 13 个本站原创**<br>
 > 来源仓库经 GitHub API 核验真实存在；第三方说明来自上游资料或维护者摘要，不等于逐项功能实测<br>
 > 🔄 最近自动复检：**2026-12-21**（复检仓库是否还在、星数是否变化；超半年没更新的标 🕰）
 
@@ -74,7 +74,7 @@ npx skills add https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools -
 | 场景 | 条目数 | 跳转 |
 |---|---:|---|
 | ✍️ 本站原创 | 13 | [查看](#catalog-original) |
-| 🇨🇳 其他中文条目 | 74 | [查看](#catalog-cn) |
+| 🇨🇳 其他中文条目 | 75 | [查看](#catalog-cn) |
 | 📄 文档办公 | 10 | [查看](#catalog-doc) |
 | 📊 PPT 演示 | 19 | [查看](#catalog-ppt) |
 | 💻 开发工程 | 36 | [查看](#catalog-dev) |
@@ -108,7 +108,7 @@ npx skills add https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools -
 | [homework-tutor-cn](https://sanhuang520-ship-it.github.io/awesome-chinese-ai-tools/homework/) · [源码](https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools/tree/main/skills/homework-tutor-cn) | 家长辅导作业助手（本站原创）：不生成给孩子直接抄写的成品，先给家长引导话术，再单列核对结果；含分学科方法与情绪对抗处理 | 仅说明文件；无独立可执行脚本；未发现运行时联网；**边界：**不生成供孩子直接抄写的答案；可另给家长核对结果 |
 
 <a id="catalog-cn"></a>
-### 🇨🇳 其他中文条目（74 个）
+### 🇨🇳 其他中文条目（75 个）
 
 | Skill | 来源 | 说明 |
 |-------|------|------|
@@ -186,6 +186,7 @@ npx skills add https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools -
 | [cn-humanizer-academic](https://github.com/ranranrannervous/cn-humanizer-academic) | ⭐9 | 中文学术论文降 AI 痕迹，针对 BERT 语义检测器 🕰<sub>2026-05-19 后未更新</sub> |
 | [CN-The-Complete-Guide-to-Building-Skill-for-Claude](https://github.com/chenqing0106/CN-The-Complete-Guide-to-Building-Skill-for-Claude) | ⭐6 | 《为 Claude 构建技能的完整指南》中文翻译：结构、模式、测试、分发 🕰<sub>2026-02-28 后未更新</sub> |
 | [ai-video-creator](https://github.com/Frank-oll/ai-video-creator) | ⭐5 | 把生活妙招选题端到端做成可发布的竖屏 AI 短视频（含配音） 🕰<sub>2026-06-11 后未更新</sub> |
+| [maliang-deai](https://github.com/Deng-m1/maliang-deai) | — | 5 场景（小说/文章/学术/营销/技术；中英日韩）免 Key 本地 AI 写作套路扫描、Fact-Lock v2 事实锚点核验、工作区批量/SARIF 扫描与可选马良中文去 AI 味 API v1 |
 
 <a id="catalog-doc"></a>
 ### 📄 文档办公（10 个）
