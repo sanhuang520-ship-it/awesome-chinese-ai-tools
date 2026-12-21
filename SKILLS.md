@@ -1,6 +1,6 @@
 # 🧩 AI Agent Skills 中文合集
 
-> **212 个 Skill 条目｜85 个中文条目｜✍️ 13 个本站原创**<br>
+> **213 个 Skill 条目｜85 个中文条目｜✍️ 13 个本站原创**<br>
 > 来源仓库经 GitHub API 核验真实存在；第三方说明来自上游资料或维护者摘要，不等于逐项功能实测<br>
 > 🔄 最近自动复检：**2026-12-21**（复检仓库是否还在、星数是否变化；超半年没更新的标 🕰）
 
@@ -79,7 +79,7 @@ npx skills add https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools -
 | 📊 PPT 演示 | 19 | [查看](#catalog-ppt) |
 | 💻 开发工程 | 36 | [查看](#catalog-dev) |
 | 🤖 Agent 与调研 | 8 | [查看](#catalog-agent) |
-| 🎨 创意设计 | 16 | [查看](#catalog-design) |
+| 🎨 创意设计 | 17 | [查看](#catalog-design) |
 | 💼 办公协作 | 13 | [查看](#catalog-biz) |
 | 📊 数据研究 | 6 | [查看](#catalog-data) |
 | 🔐 安全取证 | 7 | [查看](#catalog-sec) |
@@ -285,7 +285,7 @@ npx skills add https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools -
 | [super-video-maker-skill](https://github.com/Bomx/super-video-maker-skill) | ⭐378 | 端到端 AI 视频生产：HeyGen 数字人、Seedance/字节素材、OpenAI 配图、Remotion 合成，覆盖制作/剪辑/字幕/配乐/导出 |
 
 <a id="catalog-design"></a>
-### 🎨 创意设计（16 个）
+### 🎨 创意设计（17 个）
 
 | Skill | 来源 | 说明 |
 |-------|------|------|
@@ -305,6 +305,7 @@ npx skills add https://github.com/sanhuang520-ship-it/awesome-chinese-ai-tools -
 | [swiftui-design-skill](https://github.com/wholiver/swiftui-design-skill) | ⭐226 | SwiftUI 前端设计（中文）：反 AI 味六条铁律、设计顾问、五维评审 🕰<sub>2026-05-01 后未更新</sub> |
 | [zscc配图生成器](https://github.com/izscc/cc2image) | ⭐201 | zscc配图生成器；当用户提到封面、正文配图、配图、知识图解、内容拆图、批量生图、文章配图、手绘知识卡片、小红书、公众号配图，或说“生成一个 logo / 图标 / 小图标 / app icon”，或指定内置 49 套内容风格与 8 套 logo/图标风格时使用。 |
 | [pakco-html](https://github.com/pakco77/pakco-html) | ⭐76 | HTML 审美库（中文）：60+ 视觉风格、演示页/长页模板，一键复制 Prompt |
+| [seedream-image](https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image) | — | 通过 Ace Data Cloud 调用 Seedream 5.5 或 5.0，支持文生图、参考图编辑、组图、透明背景编辑和图层拆分。需配置 API 凭证，生成与图层处理按用量计费。 |
 
 <a id="catalog-biz"></a>
 ### 💼 办公协作（13 个）
